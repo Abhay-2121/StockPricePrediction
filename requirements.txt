@@ -1,0 +1,16 @@
+# dashboard
+streamlit==1.62.0
+yfinance==1.7.0
+pandas==3.0.5
+numpy==2.5.2
+plotly==7.0.0
+
+# notebooks
+torch==2.13.0
+scikit-learn==1.9.0
+scipy==1.18.1
+joblib==1.5.3
+matplotlib==3.11.1
+
+# tests
+pytest
