@@ -64,11 +64,6 @@ docs/PROJECT_LOG.md     full write-up
 tests/
 ```
 
-## How this was built
-
-<!-- Edit this so it accurately describes your process. -->
-I used Claude (Anthropic) as a coding assistant to implement much of the code. I made the research direction and key decisions: which hypotheses to test, adopting the day-clustered significance bar, not building per-ticker training into the dashboard, and stopping with a documented negative result rather than shipping an unvalidated predictor.
-
 ## License
 
 MIT
